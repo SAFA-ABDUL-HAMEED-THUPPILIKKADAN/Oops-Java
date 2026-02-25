@@ -43,7 +43,7 @@ public class InnerClass {
         }
     }
 
-    public static void main(String[] args) {
+    public static void main(StringFunctions[] args) {
 
         
         InnerClass outer = new InnerClass();

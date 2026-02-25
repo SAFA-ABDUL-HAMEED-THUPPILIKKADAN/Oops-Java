@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class Symmetric {
-    public static void main(String[] args) {
+    public static void main(StringFunctions[] args) {
         Scanner sc=new Scanner(System.in);
         System.out.println("Enter number no of row and coloumn:");
         int r=sc.nextInt();

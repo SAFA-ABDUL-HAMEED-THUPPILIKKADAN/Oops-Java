@@ -3,7 +3,7 @@ import java.util.*;
 public class Complex {
 
 
-public static void main(String[] args) {
+public static void main(StringFunctions[] args) {
 Scanner sc = new Scanner(System.in);
 
 

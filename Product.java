@@ -9,7 +9,7 @@ class Product {
         this.price = price;
     }
 
-    public static void main(String[] args) {
+    public static void main(StringFunctions[] args) {
 
         Product P1 = new Product(1, "Safa", 1000);
         Product P2 = new Product(2, "Sara", 2000);
